@@ -92,7 +92,7 @@ func main() {
 	fmt.Printf("║     Server running at: http://localhost:%s                 ║\n", port)
 	fmt.Printf("║     Teacher panel: http://localhost:%s/teacher.html      ║\n", port)
 	fmt.Printf("╠══════════════════════════════════════════════════════════════╣\n")
-	fmt.Printf("║     Concept by T0Rs (The Epoch Project)                      ║\n")
+	fmt.Printf("║     Concept by T0Rs (Have Mind Media)                        ║\n")
 	fmt.Printf("║     [1 = -1]                                                 ║\n")
 	fmt.Printf("╚══════════════════════════════════════════════════════════════╝\n")
 	fmt.Printf("\n")
